@@ -1,0 +1,785 @@
+main {
+  padding: 200px 30px;
+}
+
+main .home {
+  display: flex;
+  justify-content: space-between;
+}
+
+main .home span {
+  background: linear-gradient(to top, rgb(221, 186, 252) 40%, transparent 40%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+
+main .home .right-section {
+  width: 50%;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+main .home img {
+  height: 500px;
+  border-radius: 30px;
+}
+
+main .home button {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 5px;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+main .home a {
+  color: white;
+  text-decoration: none;
+}
+
+
+main .home button:hover {
+  transition: 0.5s;
+  background-color: rgb(101, 15, 160);
+}
+
+main .home .my-name {
+  font-size: 55px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+main .home .intro {
+  width: 90%;
+  line-height: 30px;
+  margin-bottom: 20px;
+
+}
+
+main .home .bottom-secetion {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+main .home .bottom-secetion div {
+  margin: 10px;
+  background-color: #f6ebfe;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  height: 106px;
+  font-weight: 300;
+  color: oklch(.373 .034 259.733);
+  line-height: 32px;
+  width: 100%;
+}
+
+
+main .home .bottom-secetion h1 {
+  font-weight: 600;
+}
+
+
+main .about {
+  position: relative;
+  z-index: 2;
+  padding: 200px 40px;
+  border: 1px solid white;
+  border-radius: 20px;
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+  background-color: white;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+main .about .right-section {
+  width: 400PX;
+}
+
+
+main .about img {
+  border-radius: 30px;
+  height: 450px;
+  width: 100%;
+  display: block;
+}
+
+
+main .about .left-section {
+  position: relative;
+}
+
+/* Floating social media box */
+main .about .social-icons {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 5px;
+
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Individual icons */
+main .about .social-icons a {
+  color: #a020f0;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+main .about .social-icons a:hover {
+  color: #6d13a8;
+  transform: translateY(-4px);
+}
+
+main .about .h1 {
+  font-weight: 700;
+  font-size: 38px;
+}
+
+main .about .p {
+  color: oklch(.446 .03 256.802);
+  line-height: 28px;
+  margin-top: 24px;
+}
+
+
+
+main .about .buttons {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Common button styling */
+main .about .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 15px 25px;
+  border-radius: 5px;
+
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+/* Purple button */
+main .about .btn-primary {
+  background-color: #a020f0;
+  color: white;
+  border: 1px solid #a020f0;
+}
+
+/* White button */
+main .about .btn-secondary {
+  background-color: white;
+  color: #222;
+  border: 1px solid #ddd;
+}
+
+/* Hover effects */
+main .about .btn-primary:hover {
+  background-color: #8515ce;
+  transform: translateY(-3px);
+}
+
+main .about .btn-secondary:hover {
+  background-color: #f5f5f5;
+  border-color: #a020f0;
+  transform: translateY(-3px);
+}
+
+
+
+
+main .process {
+  position: relative;
+  z-index: 0;
+  margin-top: -120px;
+  margin-left: -30px;
+  margin-right: -30px;
+  display: flex;
+  padding: 300px 38px 140px 38px;
+  justify-content: center;
+  align-items: center;
+  background-color: oklch(95.815% 0.00011 271.152);
+}
+
+main .process .left-section {
+  width: 652px;
+}
+
+main .process .left-section h1 {
+  font-weight: 600;
+  font-size: 48px;
+}
+
+main .process .left-section .body1 {
+  line-height: 30px;
+  width: 509px;
+  margin-bottom: 16px;
+  margin-top: 24px;
+  color: oklch(.551 .027 264.364);
+}
+
+main .process .left-section .body2 {
+  line-height: 30px;
+  width: 509px;
+  color: oklch(.551 .027 264.364);
+}
+
+
+
+main .process .right-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 70%;
+}
+
+main .process .right-section div {
+  margin: 12px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+
+
+main .process .right-section i {
+  border-radius: 6px;
+  padding: 20px;
+  color: rgb(153, 41, 251);
+  font-size: 24px;
+  background-color: oklch(95.815% 0.00011 271.152);
+  transition: all 0.3s ease;
+}
+
+main .process .right-section .title {
+  font-size: 24px;
+  font-weight: 500;
+  margin-left: 0;
+}
+
+main .process .right-section .text {
+  line-height: 24px;
+  margin-left: 0;
+  color: oklch(.551 .027 264.364);
+}
+
+main .process .right-section .container {
+  padding: 32px 32px;
+  transition: box-shadow 0.3s ease;
+}
+
+main .process .right-section .container:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+main .process .right-section .container:hover i {
+  border-radius: 6px;
+  padding: 20px;
+  color: oklch(95.815% 0.00011 271.152);
+  font-size: 24px;
+  background-color: rgb(153, 41, 251);
+}
+
+.container:nth-child(2),
+.container:nth-child(4) {
+  transform: translateY(20px);
+}
+
+
+
+
+
+
+/* PORTFOLIO SECTION */
+
+main .portfolio {
+  background-color: white;
+  margin-left: -30px;
+  margin-right: -30px;
+  padding-top: 140px;
+  padding-bottom: 140px;
+}
+
+main .portfolio .top-section {
+  text-align: center;
+  line-height: 30px;
+}
+
+main .portfolio .top-section h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+
+main .portfolio .top-section p {
+  text-align: center;
+  line-height: 30px;
+  color: oklch(.551 .027 264.364);
+  margin-bottom: 60px;
+}
+
+main .portfolio .projects-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-left: 20px;
+  margin-right: 20px;
+  ;
+}
+
+
+
+
+.project-card {
+  background-color: white;
+  border: 1px solid oklch(94% 0 0);
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+/* Project image */
+.project-image img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text content */
+.project-info {
+  padding: 30px;
+  border-top: 1px solid oklch(94% 0 0);
+}
+
+.category {
+  font-size: 12px;
+  color: #888;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.project-info h3 {
+  font-size: 19px;
+  margin: 10px 0 15px;
+  color: #222;
+}
+
+.project-info p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Case Study button */
+.case-study {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  padding: 14px 24px;
+
+  border: 1px solid #ddd;
+  border-radius: 5px;
+
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.case-study:hover {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border-color: rgb(153, 41, 251);
+}
+
+.case-study i {
+  transition: transform 0.3s ease;
+}
+
+.case-study:hover i {
+  transform: translateX(5px);
+}
+
+/* Card hover */
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+main .portfolio .more-projects {
+  text-align: center;
+  margin-top: 60px;
+}
+
+
+main .portfolio .more-projects-btn {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+main .portfolio .more-projects-btn:hover {
+  transition: 0.5s;
+  background-color: rgb(101, 15, 160);
+}
+
+
+
+
+/* PAUSE ASKING FOR PROJECT IDEA */
+main .pause-1 {
+  background-color: oklch(.21 .034 264.665);
+  text-align: center;
+  padding: 100px;
+  margin-left: -30px;
+  margin-right: -30px;
+}
+
+main .pause-1 h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+main .pause-1 p {
+  text-align: center;
+  line-height: 30px;
+  color: oklch(.551 .027 264.364);
+  margin-bottom: 60px;
+}
+
+main .pause-1 a {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 5px;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+main .pause-1 a i {
+  margin-left: 20px;
+}
+
+
+
+
+/* SERVICES SECTION */
+main .services {
+  background-color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 140px 30px;
+  margin-left: -30px;
+  margin-right: -30px;
+}
+
+
+main .services .left-section h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+main .services .left-section p {
+  font-size: 19px;
+  line-height: 28px;
+  margin-left: 0;
+  color: oklch(.551 .027 264.364);
+  margin-bottom: 20px;
+  width: 70%;
+}
+
+main .services .left-section .say-hello {
+  margin-top: 60px;
+}
+
+main .services .left-section .say-hello a {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 5px;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+main .services .left-section .say-hello:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+}
+
+
+main .services .right-section .first {
+  padding: 30px;
+  margin-top: 24px;
+  margin-bottom: 22px;
+  border-radius: 8px;
+  background-color: oklch(95% 0 0);
+  border: 1px solid oklch(91% 0 0);
+  transition: all 0.4s ease;
+
+}
+
+main .services .right-section .first:hover {
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.18);
+  border-left: 6px solid rgb(153, 41, 251);
+}
+
+main .services .right-section .first h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+main .services .right-section .first div {
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 16px;
+  margin-bottom: 7px;
+}
+
+
+
+/* CONTACT STYLE */
+
+main .contact {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  background-color: oklch(96% 0 0);
+  padding: 80px;
+  border-radius: 10px;
+  margin-left: -10px;
+  margin-right: -10px;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.18);
+}
+
+main .contact h1 {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+main .contact .contact-intro {
+  font-size: 19px;
+  line-height: 28px;
+  margin-left: 0;
+  color: oklch(.551 .027 264.364);
+  margin-bottom: 30px;
+  width: 90%;
+}
+
+main .contact .first,
+main .contact .second,
+main .contact .third {
+  display: flex;
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+  width: 63%;
+}
+
+main .contact .left-section .first i,
+main .contact .left-section .second i,
+main .contact .left-section .third i {
+  border-radius: 6px;
+  padding: 14px;
+  color: rgb(153, 41, 251);
+  font-size: 20px;
+  background-color: white;
+}
+
+main .contact .left-section .adress,
+main .contact .left-section .email,
+main .contact .left-section .phone {
+  margin-left: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+main .contact .left-section .adress p:nth-child(1),
+main .contact .left-section .email p:nth-child(1),
+main .contact .left-section .phone p:nth-child(1) {
+  color: oklch(.551 .027 264.364);
+  font-size: 13px;
+  justify-content: start;
+  margin-bottom: 8px;
+}
+
+main .contact .left-section .adress p:nth-child(2),
+main .contact .left-section .email p:nth-child(2),
+main .contact .left-section .phone p:nth-child(2) {
+  font-size: 15px;
+  justify-content: end;
+  font-weight: 500;
+}
+
+main .contact .first:hover,
+main .contact .second:hover,
+main .contact .third:hover {
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.18);
+  background-color: white;
+}
+
+main .contact .top-section .first:hover i,
+main .contact .top-section .second:hover i,
+main .contact .top-section .third:hover i {
+  color: white;
+  transition: all 0.5s ease;
+  background-color: rgb(153, 41, 251);
+}
+
+main .contact .social-icons {
+  display: flex;
+  margin-top: 40px;
+}
+
+/* Individual icons */
+main .contact .social-icons a {
+  color: rgb(153, 41, 251);
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+  background-color: oklch(96% 0 0);
+  padding: 16px 15px;
+  border-radius: 5px;
+}
+
+main .contact .social-icons a:hover {
+  color: oklch(96% 0 0);
+  transform: translateY(-4px);
+  background-color: rgb(153, 41, 251);
+}
+
+main .contact .right-section {
+  margin-left: 50px;
+}
+
+main .contact .right-section p {
+  font-size: 19px;
+  line-height: 28px;
+  margin-left: 0;
+  color: oklch(.551 .027 264.364);
+  margin-bottom: 30px;
+  width: 90%;
+}
+
+main .contact .right-section .form {
+  display: flex;
+  flex-direction: column;
+}
+
+main .contact .right-section .budget-subject {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+main .contact .right-section input {
+  margin: 20px 0 10px 5px;
+  border: none;
+  border-bottom: 2px solid oklch(88% 0 0);
+  padding: 20px 0;
+  background-color: oklch(96% 0 0);
+  outline: none;
+  transition: 0.5s ease;
+}
+
+main .contact .right-section input::placeholder {
+  font-size: 18px;
+}
+
+
+/* When input is focused */
+main .contact .right-section input:focus {
+  border-bottom-color: rgb(153, 41, 251);
+}
+
+/* Change label color too */
+main .contact .right-section input:focus-within::placeholder {
+  color: rgb(153, 41, 251);
+}
+
+
+
+main .contact .right-section button {
+  margin-left: 5px;
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 5px;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 50px;
+}
+
+main .contact .right-section button i {
+  margin-left: 8px;
+}
+
+main .contact .right-section button:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+  background-color: rgb(101, 15, 160);
+}

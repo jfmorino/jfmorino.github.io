@@ -1,0 +1,154 @@
+@media (max-width:1023px) {
+  header {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  header {
+    background-color: oklch(98% 0 0);
+    position: relative;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    border-bottom: 1px solid oklch(90% 0 0);
+  }
+
+  header .left-section {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    width: 280px;
+  }
+
+
+  header .name-avatar {
+    width: 50px;
+    height: 50px;
+    background-color: rgb(153, 41, 251);
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 500;
+    font-size: 32px;
+  }
+
+  header .logo {
+    font-weight: 600;
+    font-size: 32px;
+    margin-left: 20px;
+  }
+
+
+
+  header .right-section {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    align-items: center;
+    width: 715px;
+  }
+
+
+
+  header a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+    padding: 17px;
+  }
+
+  header a:hover {
+    transition: 0.15s;
+    color: #a855f7;
+    background-color: oklch(88% 0 0);
+    padding: 17px;
+    border-radius: 4px;
+  }
+
+}
+
+/* header {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  padding: 15px;
+}
+
+header .left-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 280px;
+}
+
+
+.name-avatar {
+  width: 50px;
+  height: 50px;
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 32px;
+}
+
+
+
+header .right-section {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  align-items: center;
+  width: 715px;
+}
+
+header .home {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 8%;
+  padding: 12px 20px;
+  font-size: 18px;
+}
+
+header .about:hover {
+  transition: 0.15s;
+
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 8%;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+header .contact {
+  background-color: rgb(153, 41, 251);
+  color: white;
+  border: 1px solid rgb(153, 41, 251);
+  border-radius: 8%;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 18px;
+} */
